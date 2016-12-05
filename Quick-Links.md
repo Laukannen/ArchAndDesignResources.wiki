@@ -1,0 +1,1 @@
+https://visualizingarchitecture.com/tag/quick-tips/
