@@ -1,0 +1,1 @@
+This is the main resources page in which I have placed various resources that I sue for Arch&Design related projects. Including texture sites, cutouts, useful plugins and tools, and overal useful items.
